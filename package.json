@@ -1,0 +1,20 @@
+{
+  "name": "solana-address-codec",
+  "version": "1.0.0",
+  "description": "Encode and decode Solana wallet addresses with base58",
+  "type": "module",
+  "main": "./index.js",
+  "files": ["index.js", "README.md"],
+  "keywords": [
+    "solana", "address", "base58", "encode", "decode",
+    "wallet", "web3", "spl", "token", "crypto", "public-key"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "base58-core": "^1.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/opensource-crypto/solana-address-codec"
+  }
+}
